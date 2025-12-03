@@ -1,0 +1,30 @@
+# Environment variables and secrets
+.env
+.env.local
+*.key
+*.pem
+
+# Database and uploads
+uploads/
+*.sql
+data/password.txt
+
+# Composer
+vendor/
+composer.lock
+
+# IDE and OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+apache/logs/
+
+# XAMPP specific
+config/config.php.local
